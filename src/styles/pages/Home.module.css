@@ -1,0 +1,128 @@
+.home {
+  min-height: 100vh;
+}
+
+.mainHero {
+  min-height: 70vh;
+}
+
+.heroActions {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  margin-top: var(--spacing-lg);
+}
+
+.sections {
+  padding: var(--spacing-2xl) 0;
+}
+
+.sectionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+  margin-top: var(--spacing-xl);
+}
+
+.sectionCard {
+  height: fit-content;
+}
+
+.interestsPreview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.interestItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--border-radius);
+}
+
+.interestIcon {
+  font-size: 1.2rem;
+}
+
+.interestTitle {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.dailyPreview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.hobbies h4, .travel h4 {
+  color: var(--accent-gold);
+  margin-bottom: var(--spacing-xs);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hobbies ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hobbies li {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-xs);
+  position: relative;
+  padding-left: var(--spacing-sm);
+}
+
+.hobbies li::before {
+  content: '✨';
+  position: absolute;
+  left: 0;
+}
+
+.travel p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .heroActions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sectionGrid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .dailyPreview {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+  }
+}
+
+@media (max-width: 480px) {
+  .sections {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .interestsPreview {
+    gap: var(--spacing-xs);
+  }
+
+  .interestItem {
+    padding: var(--spacing-xs);
+  }
+}
